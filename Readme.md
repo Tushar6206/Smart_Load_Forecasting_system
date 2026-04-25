@@ -35,4 +35,4 @@ README.md
 ```
 
 ## 👨‍💻 Author
-Shivam singh
+Tushar Sharma
